@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 10 | 9 |
+| 11 | 9 |
 
 ---
 
@@ -16,11 +16,11 @@
 - [brute force](#brute-force) (1)
 - [data structures](#data-structures) (3)
 - [dp](#dp) (4)
-- [greedy](#greedy) (1)
-- [implementation](#implementation) (9)
+- [greedy](#greedy) (2)
+- [implementation](#implementation) (10)
 - [math](#math) (1)
 - [sortings](#sortings) (1)
-- [two pointers](#two-pointers) (1)
+- [two pointers](#two-pointers) (2)
 
 ---
 
@@ -57,6 +57,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
 
 ### implementation
@@ -68,6 +69,7 @@
 | 266A | [Stones on the Table](https://codeforces.com/contest/266/problem/A) | 800 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/266/A%20-%20Stones%20on%20the%20Table/solution.java) |
 | 282A | [Bit++](https://codeforces.com/contest/282/problem/A) | 800 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/282/A%20-%20Bit%2B%2B/solution.java) |
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
+| 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.java) |
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.java) |
 | 961B | [Lecture Sleep](https://codeforces.com/contest/961/problem/B) | 1200 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/961/B%20-%20Lecture%20Sleep/solution.java) |
@@ -89,6 +91,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
 | 961B | [Lecture Sleep](https://codeforces.com/contest/961/problem/B) | 1200 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/961/B%20-%20Lecture%20Sleep/solution.java) |
 
 ---
