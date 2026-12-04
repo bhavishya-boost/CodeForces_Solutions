@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 9 | 8 |
+| 10 | 9 |
 
 ---
 
@@ -14,10 +14,11 @@
 
 - [*special](#special) (1)
 - [brute force](#brute-force) (1)
-- [data structures](#data-structures) (2)
-- [dp](#dp) (3)
+- [data structures](#data-structures) (3)
+- [dp](#dp) (4)
 - [greedy](#greedy) (1)
 - [implementation](#implementation) (9)
+- [math](#math) (1)
 - [sortings](#sortings) (1)
 - [two pointers](#two-pointers) (1)
 
@@ -40,6 +41,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 961B | [Lecture Sleep](https://codeforces.com/contest/961/problem/B) | 1200 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/961/B%20-%20Lecture%20Sleep/solution.java) |
+| 1398C | [Good Subarrays](https://codeforces.com/contest/1398/problem/C) | 1600 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/1398/C%20-%20Good%20Subarrays/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
 
 ### dp
@@ -49,6 +51,7 @@
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.java) |
 | 961B | [Lecture Sleep](https://codeforces.com/contest/961/problem/B) | 1200 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/961/B%20-%20Lecture%20Sleep/solution.java) |
+| 1398C | [Good Subarrays](https://codeforces.com/contest/1398/problem/C) | 1600 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/1398/C%20-%20Good%20Subarrays/solution.java) |
 
 ### greedy
 
@@ -69,6 +72,12 @@
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.java) |
 | 961B | [Lecture Sleep](https://codeforces.com/contest/961/problem/B) | 1200 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/961/B%20-%20Lecture%20Sleep/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1398C | [Good Subarrays](https://codeforces.com/contest/1398/problem/C) | 1600 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/1398/C%20-%20Good%20Subarrays/solution.java) |
 
 ### sortings
 
