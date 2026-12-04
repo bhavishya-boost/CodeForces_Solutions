@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 6 | 5 |
+| 7 | 6 |
 
 ---
 
@@ -15,8 +15,9 @@
 - [*special](#special) (1)
 - [brute force](#brute-force) (1)
 - [data structures](#data-structures) (1)
+- [dp](#dp) (1)
 - [greedy](#greedy) (1)
-- [implementation](#implementation) (6)
+- [implementation](#implementation) (7)
 
 ---
 
@@ -38,6 +39,12 @@
 |---|---------|------------|----------|
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
 
+### dp
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
+
 ### greedy
 
 | # | Problem | Difficulty | Solution |
@@ -52,6 +59,7 @@
 | 263A | [Beautiful Matrix](https://codeforces.com/contest/263/problem/A) | 800 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/263/A%20-%20Beautiful%20Matrix/solution.java) |
 | 266A | [Stones on the Table](https://codeforces.com/contest/266/problem/A) | 800 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/266/A%20-%20Stones%20on%20the%20Table/solution.java) |
 | 282A | [Bit++](https://codeforces.com/contest/282/problem/A) | 800 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/282/A%20-%20Bit%2B%2B/solution.java) |
+| 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/bhavishya-boost/CodeForces_Solutions/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
 
